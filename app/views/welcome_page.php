@@ -655,7 +655,7 @@ defined('PREVENT_DIRECT_ACCESS') OR exit('No direct script access allowed');
         <a href="https://lavalust.netlify.app/docs/" target="_blank" class="btn btn-primary">
             Read the Docs
         </a>
-        <a href="https://github.com/ronmarasigan/LavaLust" target="_blank" class="btn btn-ghost">
+        <a href="https://github.com/JhonMichaelRiel/michael-info" target="_blank" class="btn btn-ghost">
             View on GitHub
         </a>
     </div>
